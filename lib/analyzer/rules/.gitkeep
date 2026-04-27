@@ -1,0 +1,2 @@
+// Analysis rules are implemented in Phase 2
+// Each rule exports: (context: RuleContext) => RuleResult
